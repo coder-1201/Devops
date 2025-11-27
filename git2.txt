@@ -2,7 +2,9 @@
  think like i am 5 years old like wise give me explantion like that so when come again to visit my github readme file i will know the things which i had done today
 ---
 
-# 🧑‍💻 **Practical 1: Creating a Git Repository and Pushing to GitHub**
+# 🧑‍💻 **Practical 1: Create a simple project, push it to a remote repository on Github , and create a
+new branch. Merge this branch into the main branch and display a chronological
+history of commits.and Pull the changes on your local machine.**
 
 ## 🧠 **What I Learned**
 
@@ -1267,5 +1269,6 @@ Sure! Here’s a **normal, simple summary** of what your `maven_setup.sh` script
 6. Accessed the app via browser at `http://<EC2_PUBLIC_IP>:8080/`.
 
 ---
+
 
 
